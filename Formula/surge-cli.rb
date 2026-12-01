@@ -1,8 +1,8 @@
 class SurgeCli < Formula
   desc "CLI client for the surge.sh hosted service"
   homepage "https://surge.sh/"
-  url "https://registry.npmjs.org/surge/-/surge-0.58.0.tgz"
-  sha256 "822948e859a0cc36dc5592a717e2b0d782b72386695c3732a9fca238e91296ea"
+  url "https://registry.npmjs.org/surge/-/surge-0.58.1.tgz"
+  sha256 "e0f89385f431ebcb2bc33233e42bf4e848cfbf4be70aa1d3bb0b81edfe42bd1f"
   license "ISC"
 
   bottle do
