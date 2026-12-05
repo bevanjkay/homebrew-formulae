@@ -1,8 +1,8 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.21.1.tar.gz"
-  sha256 "a31fd2f6d72705ac0b1edf4238068a87d776a983679e0f17ae670ce9fc71e16e"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.21.2.tar.gz"
+  sha256 "be769c7946ad7e136a2d811df0d085f0c5aa6623c5af37de4873994fd346f121"
   license "MIT"
 
   bottle do
@@ -24,8 +24,8 @@ class Imsg < Formula
   # Vendored because SwiftPM cannot fetch dependencies during a Homebrew build.
   # Versions match upstream's Package.resolved for this tag.
   resource "Commander" do
-    url "https://github.com/steipete/Commander/archive/refs/tags/v0.3.0.tar.gz"
-    sha256 "5f584868a22b237f1c7106de04389c97c7825a1786431bf2b17f05f9df7bd40a"
+    url "https://github.com/steipete/Commander/archive/refs/tags/v0.3.1.tar.gz"
+    sha256 "4bd16e7656fa123d82f494008fc754497741b6205359e352f1ef413523bb5d6c"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
@@ -49,8 +49,8 @@ class Imsg < Formula
   end
 
   resource "PhoneNumberKit" do
-    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.0.14.tar.gz"
-    sha256 "b8d530ad2137c9256707d125a61057ce6050a006325bd80c2ed04db5eeb16a3c"
+    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.0.16.tar.gz"
+    sha256 "67f6f1ed68c6cc053593040b470a22abaae797bb88050562edf27a8ff8e46fd4"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
