@@ -1,8 +1,8 @@
 class SkillsNpm < Formula
   desc "Install agent skills from npm"
   homepage "https://github.com/antfu/skills-npm"
-  url "https://registry.npmjs.org/skills-npm/-/skills-npm-4.1.0.tgz"
-  sha256 "084b08ad435d95d3f28ca10823340a32b7720e867fd27beafd894c255536960b"
+  url "https://registry.npmjs.org/skills-npm/-/skills-npm-4.2.0.tgz"
+  sha256 "39900a22c081a7784ccf264a8200bf7b8e0aaf4f6a2e88146c22964e62b13156"
   license "MIT"
   head "https://github.com/antfu/skills-npm.git", branch: "main"
 
