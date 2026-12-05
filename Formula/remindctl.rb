@@ -1,8 +1,8 @@
 class Remindctl < Formula
   desc "Command-line access to Apple Reminders"
   homepage "https://github.com/openclaw/remindctl"
-  url "https://github.com/openclaw/remindctl/archive/refs/tags/v0.3.9.tar.gz"
-  sha256 "f3968efce8c80bf2b4031a50ad3bfdbcc055ec49afe5f1c5fba581596f8b4569"
+  url "https://github.com/openclaw/remindctl/archive/refs/tags/v0.3.10.tar.gz"
+  sha256 "81c71201308ffa68c1f820b619736a58e1c7fe82a55d051d83dc742fe8d88451"
   license "MIT"
 
   bottle do
@@ -19,8 +19,8 @@ class Remindctl < Formula
   end
 
   resource "Commander" do
-    url "https://github.com/steipete/Commander/archive/refs/tags/v0.3.0.tar.gz"
-    sha256 "5f584868a22b237f1c7106de04389c97c7825a1786431bf2b17f05f9df7bd40a"
+    url "https://github.com/steipete/Commander/archive/refs/tags/v0.3.1.tar.gz"
+    sha256 "4bd16e7656fa123d82f494008fc754497741b6205359e352f1ef413523bb5d6c"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/remindctl/refs/tags/v#{LATEST_VERSION}/Package.resolved"
