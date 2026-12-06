@@ -12,7 +12,7 @@ class Tvmv < Formula
     sha256 cellar: :any_skip_relocation, x86_64_linux: "9b15fbcb6f6b16756ae37366d4893b7556a5b76971a145604cc8a0f395464f4f"
   end
 
-  depends_on "ghc@9.4" => :build
+  depends_on "ghc@9.10" => :build
   depends_on "haskell-stack" => :build
 
   uses_from_macos "zlib"
