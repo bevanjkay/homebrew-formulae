@@ -1,18 +1,18 @@
 class T3CodeCli < Formula
   desc "CLI tool for T3 Code"
   homepage "https://t3.codes/"
-  url "https://registry.npmjs.org/t3/-/t3-0.1.13.tgz"
-  sha256 "6ebfe5ba06b6a41e0811c994020b1724949ac550ce1e0f5ffa3451d0d3ba6f08"
+  url "https://registry.npmjs.org/t3/-/t3-0.1.14.tgz"
+  sha256 "d2938d7008fed44f36cf7cc65b0b85c3187d190b13074db028304ba32f04ce7c"
   license "MIT"
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "1d03ab34a3116697940fcf458967164f67700f4ba46eeb96af9fd575bbdbbf9b"
-    sha256               arm64_golden_gate: "b223b687820c158a4b973ac84d33b68d934d893e6ac01946e84b8d9e20082bcd"
-    sha256               arm64_tahoe:       "da091fab11563c83d9b94116e594c985978a79ef412877209bd662beaa88b58c"
-    sha256               arm64_sequoia:     "12566522c733adfdf118ea6b62a25b99aa52e9d2600d7bde92686a65dc7da3fd"
-    sha256 cellar: :any, arm64_linux:       "d99a4e3c89e0e78df4618b827c1c48cc0913f39a4b99fdc66eadb3efeb754152"
-    sha256 cellar: :any, x86_64_linux:      "7a1629923c6c73fdfc03fc35c538fa6fbbeb670ab10bc75907a4d1f223b3b7f8"
+    manifest_sha256 "8d2d887e26fcceac262fe01f6c7fae9297c4c2f5c268d97a0a3f37f7cb0ac92a"
+    sha256               arm64_golden_gate: "117d361593be6ea4fdc17fb2ff0d54c030d62954943af8e8e60dfc2721331c8d"
+    sha256               arm64_tahoe:       "bfd4e4ae50bf6c254000cc67d76a81f9aa41716f4de4fdff6e38d9c18ecda511"
+    sha256               arm64_sequoia:     "a880d40f2a09ba5b07697bed5a03e0d6e6b99166c0432c94dc45e2e345ee5ce4"
+    sha256 cellar: :any, arm64_linux:       "52a41c8854e7f8b828d91551eedb63f8c04939565fef0e411c4e390c36c8343b"
+    sha256 cellar: :any, x86_64_linux:      "c7f2b82001ba5c66420a51c53d70f525662c8a9d7c9fbaf7e24a7b6a20e6dbac"
   end
 
   depends_on "ripgrep"
@@ -28,8 +28,8 @@ class T3CodeCli < Formula
   # formula: it cannot rewrite per-platform URLs in on_* blocks, but it does
   # update top-level resources that follow the parent's version.
   resource "darwin-arm64" do
-    url "https://github.com/pingdotgg/t3code/releases/download/v0.1.13/t3-0.1.13-darwin-arm64.tar.gz"
-    sha256 "d83b2e1ef9557e12f340a7299646203cdcdd5ee0af3272e6922c26410cfef396"
+    url "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/t3-0.1.14-darwin-arm64.tar.gz"
+    sha256 "3c81a83ff430ab595097d573b78adeb4b2106b981bba0ea1f8d138af7c7260ab"
 
     livecheck do
       formula :parent
@@ -37,8 +37,8 @@ class T3CodeCli < Formula
   end
 
   resource "linux-arm64" do
-    url "https://github.com/pingdotgg/t3code/releases/download/v0.1.13/t3-0.1.13-linux-arm64.tar.gz"
-    sha256 "c553c17db07030d032808989427db5022bf04027ebcec2218c69fb1a5fa1377f"
+    url "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/t3-0.1.14-linux-arm64.tar.gz"
+    sha256 "33044030a98677fd09fc47eb2ad01eea166c53416be25fe46269c97fe27c82af"
 
     livecheck do
       formula :parent
@@ -46,8 +46,8 @@ class T3CodeCli < Formula
   end
 
   resource "linux-x64" do
-    url "https://github.com/pingdotgg/t3code/releases/download/v0.1.13/t3-0.1.13-linux-x64.tar.gz"
-    sha256 "64e0f8446d3f618b157d4e5a0a6808ab3c8bf1a1b3e44eab3100e554be05e5d7"
+    url "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/t3-0.1.14-linux-x64.tar.gz"
+    sha256 "fa7dac81fc43fe23a0fca9aff1dfbbd3aee1c34de8081a5c3055246153ced0d2"
 
     livecheck do
       formula :parent
