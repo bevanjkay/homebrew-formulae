@@ -8,11 +8,12 @@ class SkillsNpm < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "aace2696362dec61db80955331a6aca9224cd054ac6f9c938b9e1c9d4ebea4c9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8a96200b676b88a2740eaae0e09b7e1fe3b3db0fdf25551f2b79b9448552aff2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5ca9ddcb463c45039062bfe9031f4965d29a9056cd18d2715be5b427ca878e99"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f7f2ce89a683f2a3ab339d6c3d4920cb2b45c4bb8d488351f2adf02e14f24f77"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f07e8c00c5f8496d479546b418b1ac5fa6fd0312820fbc60783ed2d9ab80e460"
+    manifest_sha256 "184fcfa97d9b0b220db0b2f44e0eda987663ca2131f52f7bef891be30d86fac5"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "80ee34628b148835acc74d21da50e7b8dabba5530b29b1d59b2d903c33d12419"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9d50637779ac433860300d51447583c8d41e02923d6424db9da78b063c0ac751"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9becad390aa2201325c877ee1d82456666e18f3dc93752d01b48f73c545fa80b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "7ce992eb9d67f3080442e7938d5aad8d5c5e700e285be68f612d5b21cf360485"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "42b831e52a989fc266e16508faab59290bcbbab36e945479b4a83c75c2dc95de"
   end
 
   depends_on "node"
