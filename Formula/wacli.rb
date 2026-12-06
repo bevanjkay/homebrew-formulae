@@ -1,18 +1,19 @@
 class Wacli < Formula
   desc "WhatsApp CLI built on whatsmeow"
   homepage "https://github.com/openclaw/wacli"
-  url "https://github.com/openclaw/wacli/archive/refs/tags/v0.26.1.tar.gz"
-  sha256 "62692e4c30275b4979431e907312dad0af4b16b45ac5616a74694cf2f8b46d74"
+  url "https://github.com/openclaw/wacli/archive/refs/tags/v0.27.0.tar.gz"
+  sha256 "ca8ba520250af5f81c00a62f0ba6ee2eae5f721d28ed6b383f21d2ec4d489e40"
   license "MIT"
   head "https://github.com/openclaw/wacli.git", branch: "main"
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "674d649e566c0182f870d0b8ce3a0c649372870389315770abf19d524a0d011a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "07ba0a0668acf58d94e290f4eacbd69c24b762f1f677a2fc6314a79f6ae32046"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d40d8f88334527f20d5a89dc60f49d37d85752ca5cdf0883bcac38706a9573f8"
-    sha256 cellar: :any,                 arm64_linux:       "849ff608b2f31bbc872e8f5204408688686befa41d39d7e43b06f933b3df45c1"
-    sha256 cellar: :any,                 x86_64_linux:      "941de024f76a9c39cb2f8f72fe400e5f2ef9eb736c83b6f2093e5a9aa21d05e5"
+    manifest_sha256 "cd89d1b9116de50be85d7d1cdc4874f7077d87bf98f23591f5121841fbf608f4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "db4de9cb580b24d6b2f970bcb6051f642c9b478c860c517b258579b5625dae12"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7a75f4d0051d4ddca834318a11cd2af2498277e50e5c0d3db65fbc60541ad77a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d27e5897219924a0e4e29af2accede006f559757ade2988ae8485306c5009eee"
+    sha256 cellar: :any,                 arm64_linux:       "47abca8d75f45cc2cc135980ed7dbdf5055beb1e32aab63d8d9e5e133397c582"
+    sha256 cellar: :any,                 x86_64_linux:      "7fa4821e82c24c8b04fd22cd8845239e567c16107e86ddd539fb9da4a2a7eead"
   end
 
   depends_on "go" => :build
