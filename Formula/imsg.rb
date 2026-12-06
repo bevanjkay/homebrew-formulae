@@ -1,15 +1,16 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.21.1.tar.gz"
-  sha256 "a31fd2f6d72705ac0b1edf4238068a87d776a983679e0f17ae670ce9fc71e16e"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.21.2.tar.gz"
+  sha256 "be769c7946ad7e136a2d811df0d085f0c5aa6623c5af37de4873994fd346f121"
   license "MIT"
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    sha256 arm64_golden_gate: "e5da712c0a7aa3c8d2313b2b3490684153017e8b10493235555fb0eda4ba180c"
-    sha256 arm64_tahoe:       "ec6db6afef96a6d948da1e7adc5b6ba715b4c257750534dd12a93311fa8757b9"
-    sha256 arm64_sequoia:     "a2f21a54e95da9cccc6821cc655c44f233312290890e01d65b103d311fc70b09"
+    manifest_sha256 "32c6810fa65eb91d8f3f871a1afe63d144ce53379f3b2c8488cd17a80b793b16"
+    sha256 arm64_golden_gate: "b23f8cd178c8e18c3c0008892fd8c1cceaf54b0a196c1f953fa2cf2d1b00a5e6"
+    sha256 arm64_tahoe:       "2198f93039038989bd9500984688e4eeed5af9633c570172aaf73c68c6875d24"
+    sha256 arm64_sequoia:     "e5840a040f6b10aa8ebb8d92d4aa0d7e9b87b398dc55016798f3c82356daeb26"
   end
 
   # A version-specified macOS requirement is satisfied on Linux, so the bare one
@@ -24,8 +25,8 @@ class Imsg < Formula
   # Vendored because SwiftPM cannot fetch dependencies during a Homebrew build.
   # Versions match upstream's Package.resolved for this tag.
   resource "Commander" do
-    url "https://github.com/steipete/Commander/archive/refs/tags/v0.3.0.tar.gz"
-    sha256 "5f584868a22b237f1c7106de04389c97c7825a1786431bf2b17f05f9df7bd40a"
+    url "https://github.com/steipete/Commander/archive/refs/tags/v0.3.1.tar.gz"
+    sha256 "4bd16e7656fa123d82f494008fc754497741b6205359e352f1ef413523bb5d6c"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
@@ -49,8 +50,8 @@ class Imsg < Formula
   end
 
   resource "PhoneNumberKit" do
-    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.0.14.tar.gz"
-    sha256 "b8d530ad2137c9256707d125a61057ce6050a006325bd80c2ed04db5eeb16a3c"
+    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.0.16.tar.gz"
+    sha256 "67f6f1ed68c6cc053593040b470a22abaae797bb88050562edf27a8ff8e46fd4"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
