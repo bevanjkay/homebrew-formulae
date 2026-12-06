@@ -7,9 +7,12 @@ class Tvmv < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "f21f66a2c2f88dc9038667d2ecca5dd99bb9ed0cf6d71456c99cb14aabfac32a"
-    sha256 cellar: :any_skip_relocation, ventura:      "828e91e57ffd50b0ed47a9839711384a3ebd15f5610330a8b702c2bc91b8450e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "9b15fbcb6f6b16756ae37366d4893b7556a5b76971a145604cc8a0f395464f4f"
+    manifest_sha256 "83f0a64cd50e9aee7819355ad12e00d5c76842cdb14b3ebb3684aca087b10bfe"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "672621ad9b0da6bbec762d8c3747d0fc014dc8240e92ba472e5dea35198c05fe"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f646fea358e389b9f6feef0e0a1d38d37edd2ccfa368e69f73435b8fa3ea1039"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "251c1c06df44f7e619981606de7cc451eca47a2408e2a3a5841855e9053aaf67"
+    sha256 cellar: :any,                 arm64_linux:       "e01ab6d8fc229445f81545f36828243bea7c7c79dd34e8bb374f6e1fcb438ce9"
+    sha256 cellar: :any,                 x86_64_linux:      "0045872385a4ec82490c47545f7ec25529d4aa75361704c293aa488bec5b8465"
   end
 
   depends_on "ghc@9.10" => :build
