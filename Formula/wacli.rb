@@ -8,12 +8,12 @@ class Wacli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "cd89d1b9116de50be85d7d1cdc4874f7077d87bf98f23591f5121841fbf608f4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "db4de9cb580b24d6b2f970bcb6051f642c9b478c860c517b258579b5625dae12"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7a75f4d0051d4ddca834318a11cd2af2498277e50e5c0d3db65fbc60541ad77a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d27e5897219924a0e4e29af2accede006f559757ade2988ae8485306c5009eee"
-    sha256 cellar: :any,                 arm64_linux:       "47abca8d75f45cc2cc135980ed7dbdf5055beb1e32aab63d8d9e5e133397c582"
-    sha256 cellar: :any,                 x86_64_linux:      "7fa4821e82c24c8b04fd22cd8845239e567c16107e86ddd539fb9da4a2a7eead"
+    manifest_sha256 "7769295541e959fdcda5e2a389f3e715b35ded02899190548ff446bd2940bb5b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bf28af1584cf93e795f566e8f7ea4551345fea0a6d6dda20fa3f3b9e9161159d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2bb4aaef53575ef44d54cc0678b86714bf0a995a646386a08b15b9a2af8fcdcc"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd106e294ff9bdd329410bb81ac783de553edb7b575156b1243de46aeef468d9"
+    sha256 cellar: :any,                 arm64_linux:       "31ed6f17640081ea70ebccec7c45d5efdba31d23de00ee1c2c4b1139e1152fb3"
+    sha256 cellar: :any,                 x86_64_linux:      "062ba421fa09c210f7baa38b72ffd416f4107238a27b6fd65adf3c11436915b1"
   end
 
   depends_on "go" => :build
