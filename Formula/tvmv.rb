@@ -1,8 +1,8 @@
 class Tvmv < Formula
   desc "Bulk-rename TV episode files with minimal fuss"
   homepage "https://github.com/keithfancher/tvmv"
-  url "https://github.com/keithfancher/tvmv/archive/refs/tags/0.7.0.tar.gz"
-  sha256 "e440412a72bf18eb403be80d271e07d4f7930c0ac1950e4fbe9874983bb25d69"
+  url "https://github.com/keithfancher/tvmv/archive/refs/tags/0.7.99.tar.gz"
+  sha256 "83bfcda1b52fe277b753b4dc7a4f0175942b3712f716d6b1f288480a185a9a72"
   license "GPL-3.0-or-later"
 
   bottle do
