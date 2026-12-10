@@ -7,10 +7,10 @@ class Remindctl < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "9110179814779e5c7768218cebbfef604c0a32fbb7d21da81a11c0fd26addbe4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "701274cf860fe4e07a65c37aebb2ae8399056a4769d6b760f6a9704753138d2e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c19cb36a5fbbc8e5ebf51927f44e8fed2a59f12d48f4c4906118cdbc4cb2642a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c30d6fc2a261b4fdb8405a8f85d1d8d6351c25f567c6bd3b4250e4de1dc50cb9"
+    manifest_sha256 "c0666246f5592833d1e54652f1ca1916455bc6f7fb10c947be6f3fa4db7ffc45"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a9c297c0c230e22c125370743b5613f7ad838f00feed9fc7a59d4575870da14d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2b6c6cc5bfded925085f2b8e6b8d137e4e389ba57d6ba13e5bbf8b28f33a89ad"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "86cf097c3cd07d69d01243121fca3c44b9a4aca74284e9a86c5f57eec95b8de3"
   end
 
   depends_on :macos
