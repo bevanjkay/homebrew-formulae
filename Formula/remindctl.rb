@@ -41,6 +41,10 @@ class Remindctl < Formula
     inreplace "Sources/RemindCore/EventKitStore.swift",
               "originalCalendarID) {\n",
               "originalCalendarID) { [eventStore, reminder] in\n"
+    # and rejects returning the freshly built, non-Sendable EKAlarm into the actor
+    inreplace "Sources/RemindCore/EventKitLocation.swift",
+              ") async throws -> EKAlarm {",
+              ") async throws -> sending EKAlarm {"
 
     system "scripts/generate-version.sh"
     system "swift", "build", "--disable-sandbox", "--configuration", "release", "--product", "remindctl"
