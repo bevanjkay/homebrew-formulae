@@ -7,12 +7,12 @@ class SurgeCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "2625f17e9ee80780d6128ef5e386fa1b0b83da5d6c74fe6aa4f6e7023a292345"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e117c99f7e7b9abe5dfcff5a68e12128dd00f161808db14df6eb9e808787ca9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "da3fcbaf3e731cb55e6a9fd8ed6b488c144f818154f51bf6365a8fd4c21ab316"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2b7d8f29c35a12e8ca554a63f62bae568af04856e7fe8855c93db38fd3e54446"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d2bea4335b7a962ed09eadc2ef4d74d4dbf5e2ee62ed1b09bfa23726d6bb2278"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "58e20f6178863610f97550502729ed5baae1f73b23e39d887ce21c817c8b4a97"
+    manifest_sha256 "3e88fe9713eeb0bec1a2a8f55484709431c96ab98f73f3af673e018f404aa97d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cefa2cbc517c559221b318df8dbf49bf492acfa2240f10be0a651544cfd67a51"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a8393397aaa6395d61673f2601a27d6d488ea7bb3164a8fe27c06cfef02f9270"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ea7b47b33a360a7ed219dee8d0603abd2ab499773dfc520aacc7558029fa7511"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c1afccde4106a0c5ad6c632c70c5ab84939e44d30725c85ab950c513ddb2bb3b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4df0c2660c2fdcfb832e58be4be834e4bd0ce1772473c4f3b7b3084c692628b7"
   end
 
   depends_on "node"
