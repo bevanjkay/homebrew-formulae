@@ -38,8 +38,8 @@ class Imsg < Formula
 
   # Only linked on Linux, but SwiftPM still has to resolve it on macOS.
   resource "CSQLite" do
-    url "https://github.com/stephencelis/CSQLite/archive/refs/tags/3.53.4.tar.gz"
-    sha256 "099669b10a2ddab6889768f8c7836ee93fc2fc57c84c6c40d8e56eb125360738"
+    url "https://github.com/jberkel/CSQLite/archive/refs/tags/3.54.0.tar.gz"
+    sha256 "680a65ab05dae229b9e4ffbaa61287ae90735bcc94593fe6af3e6a97ddcca395"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
@@ -82,7 +82,7 @@ class Imsg < Formula
               '.package(path: "vendor/checkouts/Commander")')
       s.gsub!(%r{\.package\(url: "https://github\.com/stephencelis/SQLite\.swift\.git", from: "[^"]+"\)},
               '.package(path: "vendor/checkouts/SQLite.swift")')
-      s.gsub!(%r{\.package\(url: "https://github\.com/stephencelis/CSQLite", from: "[^"]+"\)},
+      s.gsub!(%r{\.package\(url: "https://github\.com/jberkel/CSQLite", from: "[^"]+"\)},
               '.package(path: "vendor/checkouts/CSQLite")')
       s.gsub!(%r{\.package\(url: "https://github\.com/PhoneNumberKit/PhoneNumberKit\.git", from: "[^"]+"\)},
               '.package(path: "vendor/checkouts/PhoneNumberKit")')
