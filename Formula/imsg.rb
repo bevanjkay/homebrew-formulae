@@ -7,10 +7,10 @@ class Imsg < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "2b76f38930adbe03cb75a0ae7c344f353e4dddc07ab4f70f59b71e6177cb290e"
-    sha256 arm64_golden_gate: "53e521f6713b77a437ae90774c9ed53215af8e6bd1da44b9a04fde85f73d0bb2"
-    sha256 arm64_tahoe:       "3e1c9b105d4654d7b7e3d868b13d7b328b870e2a84c02a5ba1e89839fdf89636"
-    sha256 arm64_sequoia:     "41de0fa825aa3aefcc5fc2d5042532503c9bbd769890b3c4106b3aa6256f5a2f"
+    manifest_sha256 "78c17bb2b89820a0c99643634ebb84ee35219475c8a941da909441742ef12078"
+    sha256 arm64_golden_gate: "284a1fde240e60edb7822c413190cf63e138db81a99876cb3d750a00ed79aa87"
+    sha256 arm64_tahoe:       "82e7b90f49450a566453123bc3c50b726fa2b5dfb90424f36c01c564735357ec"
+    sha256 arm64_sequoia:     "375db3412153ac7c34ef3382acc208fd447e958be309e5764ee83a40775713b3"
   end
 
   # A version-specified macOS requirement is satisfied on Linux, so the bare one
