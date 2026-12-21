@@ -1,8 +1,8 @@
 class Wacli < Formula
   desc "WhatsApp CLI built on whatsmeow"
   homepage "https://github.com/openclaw/wacli"
-  url "https://github.com/openclaw/wacli/archive/refs/tags/v0.28.0.tar.gz"
-  sha256 "5eae610a6f9b5200af4ee0186953ca6a4e26baf09e10371699a1074bbbbfb835"
+  url "https://github.com/openclaw/wacli/archive/refs/tags/v0.29.0.tar.gz"
+  sha256 "d984a7f11bd39ace6375137e9b336c488404cab5ccc55f31d935c54d379f7a92"
   license "MIT"
   head "https://github.com/openclaw/wacli.git", branch: "main"
 
