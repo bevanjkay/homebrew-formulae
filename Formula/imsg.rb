@@ -1,16 +1,16 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.0.tar.gz"
-  sha256 "164ba1b6b349ac25b9589f651acbf8e665c3b03ed48bc23a18e6c089cecfd8f9"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.1.tar.gz"
+  sha256 "cf0e26ad545712fb9a3307ea5d987c5e84db16b5db877f9b387c139f528e85d5"
   license "MIT"
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "2b76f38930adbe03cb75a0ae7c344f353e4dddc07ab4f70f59b71e6177cb290e"
-    sha256 arm64_golden_gate: "53e521f6713b77a437ae90774c9ed53215af8e6bd1da44b9a04fde85f73d0bb2"
-    sha256 arm64_tahoe:       "3e1c9b105d4654d7b7e3d868b13d7b328b870e2a84c02a5ba1e89839fdf89636"
-    sha256 arm64_sequoia:     "41de0fa825aa3aefcc5fc2d5042532503c9bbd769890b3c4106b3aa6256f5a2f"
+    manifest_sha256 "78c17bb2b89820a0c99643634ebb84ee35219475c8a941da909441742ef12078"
+    sha256 arm64_golden_gate: "284a1fde240e60edb7822c413190cf63e138db81a99876cb3d750a00ed79aa87"
+    sha256 arm64_tahoe:       "82e7b90f49450a566453123bc3c50b726fa2b5dfb90424f36c01c564735357ec"
+    sha256 arm64_sequoia:     "375db3412153ac7c34ef3382acc208fd447e958be309e5764ee83a40775713b3"
   end
 
   # A version-specified macOS requirement is satisfied on Linux, so the bare one
@@ -38,8 +38,8 @@ class Imsg < Formula
 
   # Only linked on Linux, but SwiftPM still has to resolve it on macOS.
   resource "CSQLite" do
-    url "https://github.com/stephencelis/CSQLite/archive/refs/tags/3.53.4.tar.gz"
-    sha256 "099669b10a2ddab6889768f8c7836ee93fc2fc57c84c6c40d8e56eb125360738"
+    url "https://github.com/jberkel/CSQLite/archive/refs/tags/3.54.0.tar.gz"
+    sha256 "680a65ab05dae229b9e4ffbaa61287ae90735bcc94593fe6af3e6a97ddcca395"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
@@ -50,8 +50,8 @@ class Imsg < Formula
   end
 
   resource "PhoneNumberKit" do
-    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.0.16.tar.gz"
-    sha256 "67f6f1ed68c6cc053593040b470a22abaae797bb88050562edf27a8ff8e46fd4"
+    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.1.0.tar.gz"
+    sha256 "0dacbba60abdd1e45ec1afd977d97d059f3ef87b68cc178218f57ba7ac2642cf"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
@@ -62,8 +62,8 @@ class Imsg < Formula
   end
 
   resource "SQLite.swift" do
-    url "https://github.com/stephencelis/SQLite.swift/archive/refs/tags/0.17.0.tar.gz"
-    sha256 "721a620a764f1e06bb5aac174b852b58eb84b63bcc5dd6b1df3637293c80ba96"
+    url "https://github.com/stephencelis/SQLite.swift/archive/refs/tags/0.18.0.tar.gz"
+    sha256 "8c2286ef260ba873e42849f68a8b04c6d47966001483bbcec712573842345d46"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
@@ -82,7 +82,7 @@ class Imsg < Formula
               '.package(path: "vendor/checkouts/Commander")')
       s.gsub!(%r{\.package\(url: "https://github\.com/stephencelis/SQLite\.swift\.git", from: "[^"]+"\)},
               '.package(path: "vendor/checkouts/SQLite.swift")')
-      s.gsub!(%r{\.package\(url: "https://github\.com/stephencelis/CSQLite", from: "[^"]+"\)},
+      s.gsub!(%r{\.package\(url: "https://github\.com/jberkel/CSQLite", from: "[^"]+"\)},
               '.package(path: "vendor/checkouts/CSQLite")')
       s.gsub!(%r{\.package\(url: "https://github\.com/PhoneNumberKit/PhoneNumberKit\.git", from: "[^"]+"\)},
               '.package(path: "vendor/checkouts/PhoneNumberKit")')
