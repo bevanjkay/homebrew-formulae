@@ -1,19 +1,19 @@
 class Wacli < Formula
   desc "WhatsApp CLI built on whatsmeow"
   homepage "https://github.com/openclaw/wacli"
-  url "https://github.com/openclaw/wacli/archive/refs/tags/v0.28.0.tar.gz"
-  sha256 "5eae610a6f9b5200af4ee0186953ca6a4e26baf09e10371699a1074bbbbfb835"
+  url "https://github.com/openclaw/wacli/archive/refs/tags/v0.29.0.tar.gz"
+  sha256 "d984a7f11bd39ace6375137e9b336c488404cab5ccc55f31d935c54d379f7a92"
   license "MIT"
   head "https://github.com/openclaw/wacli.git", branch: "main"
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "7769295541e959fdcda5e2a389f3e715b35ded02899190548ff446bd2940bb5b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bf28af1584cf93e795f566e8f7ea4551345fea0a6d6dda20fa3f3b9e9161159d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2bb4aaef53575ef44d54cc0678b86714bf0a995a646386a08b15b9a2af8fcdcc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd106e294ff9bdd329410bb81ac783de553edb7b575156b1243de46aeef468d9"
-    sha256 cellar: :any,                 arm64_linux:       "31ed6f17640081ea70ebccec7c45d5efdba31d23de00ee1c2c4b1139e1152fb3"
-    sha256 cellar: :any,                 x86_64_linux:      "062ba421fa09c210f7baa38b72ffd416f4107238a27b6fd65adf3c11436915b1"
+    manifest_sha256 "fc29a45fd6f3dadb0ec77cde47541d85810463efcaa61cac424097cc020d1ae3"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fafb0133857481c29d1d959cade05d9c3b63a21b4945d379b7b8a4f47cb5e92c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1166d10bed9801f0752c00d51986fa77193fca68ad472b65c7a491e13debe41c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5fa67b325d17469a7e5fbb056304bd9f03ff824bfda4b6e1b40c940783e67d0c"
+    sha256 cellar: :any,                 arm64_linux:       "941a15e85162ee6cc34318e30a7e3fe9e763e8a15882a1db1c3c1ef0a27468f1"
+    sha256 cellar: :any,                 x86_64_linux:      "af3ce173054a32a15f22e825b086e9e5bc3fd4ea65b5d796645e86b64bb83854"
   end
 
   depends_on "go" => :build
