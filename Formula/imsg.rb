@@ -1,8 +1,8 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.0.tar.gz"
-  sha256 "164ba1b6b349ac25b9589f651acbf8e665c3b03ed48bc23a18e6c089cecfd8f9"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.1.tar.gz"
+  sha256 "cf0e26ad545712fb9a3307ea5d987c5e84db16b5db877f9b387c139f528e85d5"
   license "MIT"
 
   bottle do
@@ -50,8 +50,8 @@ class Imsg < Formula
   end
 
   resource "PhoneNumberKit" do
-    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.0.16.tar.gz"
-    sha256 "67f6f1ed68c6cc053593040b470a22abaae797bb88050562edf27a8ff8e46fd4"
+    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.1.0.tar.gz"
+    sha256 "0dacbba60abdd1e45ec1afd977d97d059f3ef87b68cc178218f57ba7ac2642cf"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
@@ -62,8 +62,8 @@ class Imsg < Formula
   end
 
   resource "SQLite.swift" do
-    url "https://github.com/stephencelis/SQLite.swift/archive/refs/tags/0.17.0.tar.gz"
-    sha256 "721a620a764f1e06bb5aac174b852b58eb84b63bcc5dd6b1df3637293c80ba96"
+    url "https://github.com/stephencelis/SQLite.swift/archive/refs/tags/0.18.0.tar.gz"
+    sha256 "8c2286ef260ba873e42849f68a8b04c6d47966001483bbcec712573842345d46"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
