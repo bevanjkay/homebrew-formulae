@@ -1,8 +1,8 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.1.tar.gz"
-  sha256 "cf0e26ad545712fb9a3307ea5d987c5e84db16b5db877f9b387c139f528e85d5"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.2.tar.gz"
+  sha256 "04c693646ff19e80bc63aa5d40e1a662b5828020899fbb3c47b39699de0b4b0f"
   license "MIT"
 
   bottle do
@@ -50,8 +50,8 @@ class Imsg < Formula
   end
 
   resource "PhoneNumberKit" do
-    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.1.0.tar.gz"
-    sha256 "0dacbba60abdd1e45ec1afd977d97d059f3ef87b68cc178218f57ba7ac2642cf"
+    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.1.1.tar.gz"
+    sha256 "e365d1eac03abaa6f86b436885b30a640cd97571588f4d20fbf1aba6e8b15d38"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
