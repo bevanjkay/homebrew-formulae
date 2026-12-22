@@ -1,16 +1,16 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.1.tar.gz"
-  sha256 "cf0e26ad545712fb9a3307ea5d987c5e84db16b5db877f9b387c139f528e85d5"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.2.tar.gz"
+  sha256 "04c693646ff19e80bc63aa5d40e1a662b5828020899fbb3c47b39699de0b4b0f"
   license "MIT"
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "78c17bb2b89820a0c99643634ebb84ee35219475c8a941da909441742ef12078"
-    sha256 arm64_golden_gate: "284a1fde240e60edb7822c413190cf63e138db81a99876cb3d750a00ed79aa87"
-    sha256 arm64_tahoe:       "82e7b90f49450a566453123bc3c50b726fa2b5dfb90424f36c01c564735357ec"
-    sha256 arm64_sequoia:     "375db3412153ac7c34ef3382acc208fd447e958be309e5764ee83a40775713b3"
+    manifest_sha256 "6bd549a2118ad6fa07103163c730bacfe96dfcd3a815795529ecdb7837721975"
+    sha256 arm64_golden_gate: "df8689eaa8e3bf005aa63cf4d62140b2e1bb16f68eac00d8a50426c4fa95c63d"
+    sha256 arm64_tahoe:       "b2df9968b6dc7ecf663845d8da5a11a82df388a2b14235ad9f85afb977de7a41"
+    sha256 arm64_sequoia:     "dc798565b200bd7ad17c47133002c0f8c5d6e0d406cac28a4f625cfa9122c98f"
   end
 
   # A version-specified macOS requirement is satisfied on Linux, so the bare one
@@ -50,8 +50,8 @@ class Imsg < Formula
   end
 
   resource "PhoneNumberKit" do
-    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.1.0.tar.gz"
-    sha256 "0dacbba60abdd1e45ec1afd977d97d059f3ef87b68cc178218f57ba7ac2642cf"
+    url "https://github.com/PhoneNumberKit/PhoneNumberKit/archive/refs/tags/5.1.1.tar.gz"
+    sha256 "e365d1eac03abaa6f86b436885b30a640cd97571588f4d20fbf1aba6e8b15d38"
 
     livecheck do
       url "https://raw.githubusercontent.com/openclaw/imsg/refs/tags/v#{LATEST_VERSION}/Package.resolved"
