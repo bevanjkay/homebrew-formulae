@@ -1,8 +1,8 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.2.tar.gz"
-  sha256 "04c693646ff19e80bc63aa5d40e1a662b5828020899fbb3c47b39699de0b4b0f"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.3.tar.gz"
+  sha256 "0c74df441e09ba4e7e5f2114779848a95c82fb96ad06e0dd0f345d04bb6579e6"
   license "MIT"
 
   bottle do
