@@ -1,16 +1,16 @@
 class Imsg < Formula
   desc "Send and read iMessage / SMS from the terminal"
   homepage "https://github.com/openclaw/imsg"
-  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.2.tar.gz"
-  sha256 "04c693646ff19e80bc63aa5d40e1a662b5828020899fbb3c47b39699de0b4b0f"
+  url "https://github.com/openclaw/imsg/archive/refs/tags/v0.22.3.tar.gz"
+  sha256 "0c74df441e09ba4e7e5f2114779848a95c82fb96ad06e0dd0f345d04bb6579e6"
   license "MIT"
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "6bd549a2118ad6fa07103163c730bacfe96dfcd3a815795529ecdb7837721975"
-    sha256 arm64_golden_gate: "df8689eaa8e3bf005aa63cf4d62140b2e1bb16f68eac00d8a50426c4fa95c63d"
-    sha256 arm64_tahoe:       "b2df9968b6dc7ecf663845d8da5a11a82df388a2b14235ad9f85afb977de7a41"
-    sha256 arm64_sequoia:     "dc798565b200bd7ad17c47133002c0f8c5d6e0d406cac28a4f625cfa9122c98f"
+    manifest_sha256 "a46c4d6c2ddea8cff117f6873d5b890d272e61e0ef8c5c801a5a335c149e0cd0"
+    sha256 arm64_golden_gate: "2bce52ec090434262378e8d04db0e694199a0d3657f72eeb61840915e4044b5c"
+    sha256 arm64_tahoe:       "58adbcb719f259b42324bec20b22a9898f59f373d6ef942e838971ba9216d7a6"
+    sha256 arm64_sequoia:     "b64894894800ab0b9252cc29c09f88095cd04962770c18595d841c2a74c0c3fb"
   end
 
   # A version-specified macOS requirement is satisfied on Linux, so the bare one
