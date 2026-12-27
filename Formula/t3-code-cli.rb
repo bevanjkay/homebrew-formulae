@@ -7,12 +7,12 @@ class T3CodeCli < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    manifest_sha256 "1a89f49053400589d55cc9fb939edd8b985cea19ae2c70193310b7b7c2d83fb4"
-    sha256 cellar: :any, arm64_golden_gate: "a95934411f8fbc6a72d91e4b6591c3dbd630f8970a5728da092f18221b523689"
-    sha256 cellar: :any, arm64_tahoe:       "4664e23cb2bac0d871221f60604376d5931adc6613c3705ea7e5c24ee8eb11f0"
-    sha256 cellar: :any, arm64_sequoia:     "6173b58f0368931723de17e4b59bbf274785fe36e2c30325ce6f34aab2a0a32d"
-    sha256 cellar: :any, arm64_linux:       "624e811313638008d06795454201e1726ed4c55001bd0bd63ce854c6a075609f"
-    sha256 cellar: :any, x86_64_linux:      "51961dc8245092ad75c28c75fa8e5cf258506a35ca09821756db2ad2646736cc"
+    manifest_sha256 "e719d5e9b45a4ff8393b787d085b09acf11db80944f6e9fd2a6c2a950f3d0c6e"
+    sha256 cellar: :any, arm64_golden_gate: "4170d201c1b8b7c88f1db3f7e86a63fe92505e7d32634b9fd2f3c440b8e503d0"
+    sha256 cellar: :any, arm64_tahoe:       "a7c041779364c0c1fe0a391bee3b06acf9da1f7f721ae47e0a6300d673a25ae1"
+    sha256 cellar: :any, arm64_sequoia:     "483a1a890ee01b0fcf14c6c8d4826eb7a946e135889a5f3a4e0d6ad6a15fe9f7"
+    sha256 cellar: :any, arm64_linux:       "631320e13bd8b49353621cbb24fba9c2f25dcde26490806535826319d235d791"
+    sha256 cellar: :any, x86_64_linux:      "8e4d764365b49b5c1a10575defafbc1aea6710d4ae57ad2aafe1fad03a8b9775"
   end
 
   depends_on "ripgrep"
