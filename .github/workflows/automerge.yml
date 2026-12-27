@@ -123,8 +123,11 @@ jobs:
               gh api \
                 --header 'Accept: application/vnd.github+json' \
                 --header 'X-GitHub-Api-Version: 2022-11-28' \
-                "repos/$GH_REPO/pulls/$PR/reviews?per_page=100" \
-                --jq 'map(select(.author_association == "OWNER" or
+                --paginate \
+                --slurp \
+                "repos/$GH_REPO/pulls/$PR/reviews?per_page=100" |
+                jq 'add |
+                      map(select(.author_association == "OWNER" or
                                  .author_association == "MEMBER" or
                                  .author_association == "COLLABORATOR")) |
                         group_by(.user.login) | map(last) |
