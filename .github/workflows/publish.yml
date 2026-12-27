@@ -86,6 +86,40 @@ jobs:
           fi
           echo "head_ref=$head_ref" >> "$GITHUB_OUTPUT"
 
+      - name: Check CI passed
+        id: check-ci
+        working-directory: ${{ steps.set-up-homebrew.outputs.repository-path }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_HEAD_SHA: ${{ inputs.head_sha }}
+        run: |
+          head_sha="$(git rev-parse HEAD)"
+          if [[ -n "$INPUT_HEAD_SHA" ]] && [[ "${INPUT_HEAD_SHA,,}" != "$head_sha" ]]
+          then
+            echo "::error ::PR #$PR is at $head_sha but expected $INPUT_HEAD_SHA!"
+            exit 1
+          fi
+
+          # `brew pr-pull` only checks that the run completed, not that it succeeded.
+          result="$(
+            gh api \
+              --method GET \
+              --header 'Accept: application/vnd.github+json' \
+              --header 'X-GitHub-Api-Version: 2022-11-28' \
+              "repos/$GH_REPO/actions/workflows/tests.yml/runs" \
+              --field head_sha="$head_sha" \
+              --field event=pull_request \
+              --field per_page=1 \
+              --jq '.workflow_runs[0] | if . then .conclusion // .status else "missing" end'
+          )"
+          if [[ "$result" != "success" ]]
+          then
+            echo "::error ::CI for PR #$PR at $head_sha is not successful: $result"
+            exit 1
+          fi
+
+          echo "head_sha=$head_sha" >> "$GITHUB_OUTPUT"
+
       - name: Pull bottles
         id: brew-pr-pull
         working-directory: ${{ steps.set-up-homebrew.outputs.repository-path }}
@@ -95,7 +129,7 @@ jobs:
           HOMEBREW_GITHUB_PACKAGES_USER: ${{ github.repository_owner }}
           AUTOSQUASH: ${{ inputs.autosquash }}
           INPUT_MESSAGE: ${{ inputs.message }}
-          INPUT_HEAD_SHA: ${{ inputs.head_sha }}
+          HEAD_SHA: ${{ steps.check-ci.outputs.head_sha }}
         run: |
           pr_pull_args=(
             --debug
@@ -103,6 +137,7 @@ jobs:
             --no-cherry-pick
             --tap="$GH_REPO"
             --workflows=tests.yml
+            --head-sha="$HEAD_SHA"
           )
 
           # `--autosquash` rewords and reformats commits; `--clean` leaves them alone.
@@ -115,11 +150,6 @@ jobs:
             fi
           else
             pr_pull_args+=(--clean)
-          fi
-
-          if [[ -n "$INPUT_HEAD_SHA" ]]
-          then
-            pr_pull_args+=(--head-sha="$INPUT_HEAD_SHA")
           fi
 
           brew pr-pull "${pr_pull_args[@]}" "$PR"

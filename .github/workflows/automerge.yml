@@ -81,6 +81,7 @@ jobs:
         id: approval-status
         env:
           GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           PR: ${{ steps.pr.outputs.number }}
           QUERY: |-
             query ($owner: String!, $name: String!, $pr: Int!) {
@@ -116,17 +117,22 @@ jobs:
             attempt=$(( attempt + 1 ))
 
             # Only reviews from users with write access count, as anyone can
-            # submit an approving review on a public repository.
+            # submit an approving review on a public repository. The approval must
+            # be for this commit, as later pushes do not dismiss earlier reviews.
             approved="$(
               gh api \
                 --header 'Accept: application/vnd.github+json' \
                 --header 'X-GitHub-Api-Version: 2022-11-28' \
-                "repos/$GH_REPO/pulls/$PR/reviews?per_page=100" \
-                --jq 'map(select(.author_association == "OWNER" or
+                --paginate \
+                --slurp \
+                "repos/$GH_REPO/pulls/$PR/reviews?per_page=100" |
+                jq 'add |
+                      map(select(.author_association == "OWNER" or
                                  .author_association == "MEMBER" or
                                  .author_association == "COLLABORATOR")) |
-                        group_by(.user.login) | map(last.state) |
-                          any(. == "APPROVED") and all(. != "CHANGES_REQUESTED")'
+                        group_by(.user.login) | map(last) |
+                          any(.state == "APPROVED" and .commit_id == env.HEAD_SHA) and
+                          all(.state != "CHANGES_REQUESTED")'
             )"
             complete="$(
               gh api graphql \
@@ -184,6 +190,7 @@ jobs:
       - name: Dispatch publish workflow
         env:
           GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           PR: ${{ needs.status-check.outputs.pull-number }}
         run: |
           RUN_NAME="Publish PR #$PR"
@@ -202,4 +209,7 @@ jobs:
             exit 0
           fi
 
-          gh workflow run publish.yml --ref main --field pull_request="$PR"
+          gh workflow run publish.yml \
+            --ref main \
+            --field pull_request="$PR" \
+            --field head_sha="$HEAD_SHA"
