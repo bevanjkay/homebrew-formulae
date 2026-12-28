@@ -45,6 +45,7 @@ jobs:
         run: brew test-bot --only-tap-syntax
 
   setup-matrix:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-slim
     needs: check-syntax
     permissions:
