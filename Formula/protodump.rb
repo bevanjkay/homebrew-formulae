@@ -1,9 +1,9 @@
 class Protodump < Formula
   desc "Dump all Protobuf file descriptors from a given binary as .proto files"
   homepage "https://github.com/arkadiyt/protodump"
-  url "https://github.com/arkadiyt/protodump/archive/3bb63dd0710124b4393d9f2fce22dcc53d230f79.tar.gz"
-  version "2026.06.27"
-  sha256 "b86cad278b53de238a55db51a4555cedde40740bcc4ae20f86d1b7eee54ae353"
+  url "https://github.com/arkadiyt/protodump/archive/d398fada3452b87e6f0879d9cdf3dad31bb74d6e.tar.gz"
+  version "2026.09.27"
+  sha256 "201008e79fa0e7030e909859884ebe49280a671afbc9c7bc22d56e3e073e5bad"
   head "https://github.com/arkadiyt/protodump.git", branch: "main"
 
   livecheck do
@@ -15,11 +15,12 @@ class Protodump < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "9e8fbae55764a9ee1fbf433e84bd5748885929b24167ad71f70fff7214ca64c3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "86a2536223ba7fb6143bfd320d5ccb042a1e1815b43b2a2a521b935ba076f1b1"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "e64bb17aefc1126a1a281ca1f080b6d434d0a6dae8a66c9dbaf9d990f17e7a4e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "ba27a191f74802333971b674f9cd94d2cc2f7feb9e140199612a7edffdb21e0b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c10f75d92b20da18b1d6584954f5f9b9a32fa45eef18eba8eda8828719509b3b"
+    manifest_sha256 "6e742b5ded5d822bdb70dbac9a6561d3bbfd2cfaf739bc3a68d2b6a302018783"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6daf2df181632a870fdd73343480b7dab02ffca86e65b3b20970ba8f0c4958a6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4aee9ce9562212f422affd40ced3f82db89de3f6e0813523a16e178a5b7d7de7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fdadaf24a0d1f4e29be936b32338ec6fb26c676fc78627e4b6746df85293cac8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "cf3842142581fcb7ceae0a03fcb8bb0acb9d1e4e57b98846938d76b2761da1ce"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "53dbd99cdea1f56f06d89fdd5105a13fb5b97bf09d6479da63952390f375ecf2"
   end
 
   depends_on "go" => :build
