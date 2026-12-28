@@ -2,4 +2,3 @@ rules:
   dangerous-triggers:
     ignore:
       - automerge.yml
-      - triage.yml
