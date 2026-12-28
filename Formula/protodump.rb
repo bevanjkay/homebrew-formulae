@@ -1,9 +1,9 @@
 class Protodump < Formula
   desc "Dump all Protobuf file descriptors from a given binary as .proto files"
   homepage "https://github.com/arkadiyt/protodump"
-  url "https://github.com/arkadiyt/protodump/archive/3bb63dd0710124b4393d9f2fce22dcc53d230f79.tar.gz"
-  version "2026.06.27"
-  sha256 "b86cad278b53de238a55db51a4555cedde40740bcc4ae20f86d1b7eee54ae353"
+  url "https://github.com/arkadiyt/protodump/archive/d398fada3452b87e6f0879d9cdf3dad31bb74d6e.tar.gz"
+  version "2026.09.27"
+  sha256 "201008e79fa0e7030e909859884ebe49280a671afbc9c7bc22d56e3e073e5bad"
   head "https://github.com/arkadiyt/protodump.git", branch: "main"
 
   livecheck do
