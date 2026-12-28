@@ -172,6 +172,15 @@ jobs:
           cask: false
           test-bot: false
 
+      # Temporary: remove once Homebrew/brew#25026 is merged.
+      - name: Use Homebrew/brew#25026
+        env:
+          BREW_SHA: b19bb7a86c447dbd472741c59ffc415d75813c4b
+        run: |
+          brew_repository="$(brew --repository)"
+          git -C "$brew_repository" fetch origin "$BREW_SHA"
+          git -C "$brew_repository" checkout --force --detach "$BREW_SHA"
+
       - name: Download bottles from GitHub Actions
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:

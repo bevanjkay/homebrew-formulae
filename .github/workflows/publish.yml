@@ -68,6 +68,15 @@ jobs:
         id: set-up-homebrew
         uses: Homebrew/actions/setup-homebrew@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
 
+      # Temporary: remove once Homebrew/brew#25026 is merged.
+      - name: Use Homebrew/brew#25026
+        env:
+          BREW_SHA: b19bb7a86c447dbd472741c59ffc415d75813c4b
+        run: |
+          brew_repository="$(brew --repository)"
+          git -C "$brew_repository" fetch origin "$BREW_SHA"
+          git -C "$brew_repository" checkout --force --detach "$BREW_SHA"
+
       - name: Set up git
         uses: Homebrew/actions/git-user-config@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
 
