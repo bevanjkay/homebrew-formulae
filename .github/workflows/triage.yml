@@ -1,6 +1,6 @@
 name: Triage tasks
 
-on: pull_request_target
+on: pull_request
 
 concurrency:
   group: "triage-${{ github.event.number }}"
@@ -8,17 +8,17 @@ concurrency:
 
 permissions:
   contents: read
+  pull-requests: write # for Homebrew/actions/label-pull-requests
 
 jobs:
   triage:
     runs-on: ubuntu-slim
-    environment: github_actions
     steps:
       - name: Label pull request
         uses: Homebrew/actions/label-pull-requests@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
         if: always()
         with:
-          token: ${{ secrets.BOT_TOKEN }}
+          token: ${{ github.token }}
           def: |
             - label: macos only
               content: depends_on :macos
