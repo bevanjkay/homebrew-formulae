@@ -3,9 +3,8 @@ class BibleImport < Formula
 
   desc "Import custom Bibles into ProPresenter"
   homepage "https://github.com/martijnlentink/propresenter-custom-bibles"
-  url "https://github.com/martijnlentink/propresenter-custom-bibles/archive/refs/tags/2025-10-05.tar.gz"
-  sha256 "9164e61ceaceec378e202396f68e7ddf9d51dbd0a78acfb9bf107dd63a023617"
-  revision 1
+  url "https://github.com/martijnlentink/propresenter-custom-bibles/archive/refs/tags/2026-12-30.tar.gz"
+  sha256 "6ec15250fb7278289bdb332bbb5e1c414680fbed56d06b3abb0a06e109e150c5"
 
   livecheck do
     url :stable
