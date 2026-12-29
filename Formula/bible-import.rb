@@ -106,7 +106,7 @@ class BibleImport < Formula
 
   def install
     inreplace "bible_import.spec",
-              "target_arch='universal2' if sys.platform == 'darwin' else None,",
+              "target_arch='arm64' if sys.platform == 'darwin' else None,",
               "target_arch=None,"
 
     venv = virtualenv_create(buildpath, python3)
