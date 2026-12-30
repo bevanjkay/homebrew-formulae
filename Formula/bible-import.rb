@@ -14,11 +14,12 @@ class BibleImport < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/bevanjkay/formulae"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "a1771ae0b42f74cac69ccb3fcf696f88d460fb269a066ac2797e4ff4185bae4b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "a6ec095abce4624dbd6585c0021ad0bf227e25244849101222813ef83961ddd1"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "b076ff39dbadf964c7af80994955a8e679f1a7f8b288057632af188f9ce334b5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "4921f3b34c3d43c05863dd973ca5e86aec88a40b5b9e50a32caa202950476712"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8c993d7d1777efb4b4411b6a2cb6c30fdb8572efc20d6a3deb960b0d9d7dde09"
+    manifest_sha256 "1ed31daec2af8266e8ea84d0910c7f93e648b43a51467e67fa84ab1646e9de4a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0385de3f946e5d11a97715cbde5ac2629f3f5919e813a05a0b8c4130f118dedf"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f8e51ac7722e1c672461c58666dc5a139a0155fa6f0cae1c15e9f1d8088a062e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d56d7f9e95df1b8ef746a60b58a033cf91d7a50b561e3b2114101374b8cfda7e"
+    sha256 cellar: :any,                 arm64_linux:       "3aa27085ae42dabd8f52d3714b4952db910d0affa3e8612c880375ace7871893"
+    sha256 cellar: :any,                 x86_64_linux:      "a788103e272e433e69b6446c657bea84a3f312805fab637220f0d72d0165bfd4"
   end
 
   depends_on "certifi" => :no_linkage
