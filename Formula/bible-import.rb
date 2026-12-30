@@ -22,7 +22,6 @@ class BibleImport < Formula
   end
 
   depends_on "certifi" => :no_linkage
-  depends_on "openssl@3"
   depends_on "python-packaging" => :no_linkage
   depends_on "python@3.14"
   uses_from_macos "libxml2"
