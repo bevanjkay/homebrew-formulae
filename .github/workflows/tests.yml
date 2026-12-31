@@ -29,7 +29,7 @@ jobs:
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
-        uses: Homebrew/actions/setup-homebrew@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
+        uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
         with:
           core: false
           cask: false
@@ -107,7 +107,7 @@ jobs:
       BOTTLES_DIR: ${{ matrix.working_directory || github.workspace }}/bottles
     steps:
       - name: Pre-test steps
-        uses: Homebrew/actions/pre-build@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
+        uses: Homebrew/actions/pre-build@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
         with:
           bottles-directory: ${{ env.BOTTLES_DIR }}
           cleanup: ${{ matrix.cleanup_before }}
@@ -135,7 +135,7 @@ jobs:
         if: >
           github.event_name == 'pull_request' &&
           !contains(fromJson('["skipped", "cancelled"]'), steps.brew-test-bot-formulae.conclusion)
-        uses: Homebrew/actions/post-build@61b401267256bb9c047d6d1481b176d5772a0ba7 # 2026.11.23.1
+        uses: Homebrew/actions/post-build@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
         with:
           bottles-directory: ${{ env.BOTTLES_DIR }}
           logs-directory: ${{ format('{0}/logs', env.BOTTLES_DIR) }}
